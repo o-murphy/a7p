@@ -29,7 +29,7 @@ classifiers = [
 dependencies = [
     "google==3.0.0",
     "protobuf>=7.35.1",
-    "tqdm==4.70.1",
+    "tqdm==4.70.2",
     "typing_extensions==4.16.0",
     "fastjsonschema>=2.21.2",
     "jsonschema>=4.25.2",
